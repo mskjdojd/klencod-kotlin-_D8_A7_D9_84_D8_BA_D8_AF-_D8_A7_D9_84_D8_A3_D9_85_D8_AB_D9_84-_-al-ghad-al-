@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Cairo", "Tajawal", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Tajawal", "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #09162B;
+  --color-navy-900: #0F2547;
+  --color-navy-800: #173461;
+  --color-navy-700: #21457D;
+  --color-gold-600: #8B6418;
+  --color-gold-500: #C59B42;
+  --color-gold-400: #E5C16C;
+  --color-gold-300: #F4D993;
+  --color-gold-100: #FAF3DF;
+}
+
+@layer base {
+  html {
+    font-family: "Cairo", "Tajawal", sans-serif;
+    scroll-behavior: smooth;
+    color-scheme: light;
+    color: #0F172A;
+    background-color: #F8FAFC;
+  }
+
+  html.dark {
+    color-scheme: dark;
+    color: #F1F5F9;
+    background-color: #020617;
+  }
+
+  html select option {
+    background-color: #FFFFFF;
+    color: #0F172A;
+  }
+
+  html.dark select option {
+    background-color: #0F172A;
+    color: #F8FAFC;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Tajawal", "Cairo", sans-serif;
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer components {
+  .gold-note-box {
+    border-radius: 0.875rem;
+    border: 1.5px solid #B8862D;
+    background-color: #FFFDF5;
+    padding: 0.875rem 1rem;
+    color: #0F172A;
+    box-shadow: 0 1px 2px rgba(139, 100, 24, 0.1);
+  }
+
+  .dark .gold-note-box {
+    border-color: #E5C16C;
+    background-color: #161F33;
+    color: #FEF9E7;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

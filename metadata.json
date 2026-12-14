@@ -1,0 +1,6 @@
+{
+  "name": "الغد الأمثل | Al-Ghad Al-Amthal",
+  "description": "منصة الغد الأمثل لإدارة التواصل المدرسي الذكي بين المدرسة وأولياء الأمور - معاً نحو مستقبل تعليمي أفضل",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
